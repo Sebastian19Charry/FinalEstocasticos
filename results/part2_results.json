@@ -1,0 +1,223 @@
+{
+  "seed": 2026,
+  "validation": {
+    "threshold": 0.2,
+    "p_exact": 0.18065521426308934,
+    "z_95": 1.96,
+    "records": [
+      {
+        "N": 10,
+        "p_hat": 0.2,
+        "ci_low": 0.056680947980693314,
+        "ci_high": 0.5098431532792765,
+        "half_width": 0.22658110264929163,
+        "abs_error": 0.019344785736910675,
+        "contains_exact": true
+      },
+      {
+        "N": 100,
+        "p_hat": 0.22,
+        "ci_low": 0.15001174503655804,
+        "ci_high": 0.3107053471500031,
+        "half_width": 0.08034680105672251,
+        "abs_error": 0.039344785736910665,
+        "contains_exact": true
+      },
+      {
+        "N": 1000,
+        "p_hat": 0.188,
+        "ci_low": 0.1649943095437335,
+        "ci_high": 0.21339367517417424,
+        "half_width": 0.024199682815220364,
+        "abs_error": 0.007344785736910664,
+        "contains_exact": true
+      },
+      {
+        "N": 10000,
+        "p_hat": 0.1818,
+        "ci_low": 0.17436333631157883,
+        "ci_high": 0.18948104922927175,
+        "half_width": 0.007558856458846457,
+        "abs_error": 0.0011447857369106529,
+        "contains_exact": true
+      },
+      {
+        "N": 100000,
+        "p_hat": 0.18242,
+        "ci_low": 0.18003858232618772,
+        "ci_high": 0.1848258170430461,
+        "half_width": 0.0023936173584291993,
+        "abs_error": 0.0017647857369106623,
+        "contains_exact": true
+      }
+    ],
+    "slope_half_width_loglog": -0.49788504126241817,
+    "slope_abs_error_loglog": -0.3615906852172419,
+    "all_intervals_cover_exact": true
+  },
+  "saturation": {
+    "n_paths": 1000,
+    "dt_s": 0.1,
+    "threshold_per_replica_req_s": 8.0,
+    "m_peak_req_s": 25.0,
+    "deterministic_replicas": 4,
+    "recommended_replicas": 6,
+    "simulated_peak_summary": {
+      "mean_peak_req_s": 32.62085513988302,
+      "p95_peak_req_s": 42.65098153108026,
+      "max_peak_req_s": 56.585699324062546
+    },
+    "metrics_by_c": [
+      {
+        "c": 2,
+        "threshold_req_s": 16.0,
+        "saturation_prob": {
+          "p_hat": 1.0,
+          "ci_low": 0.9961731014136095,
+          "ci_high": 1.0,
+          "half_width": 0.001913449293195261,
+          "meets_5pct_upper": false
+        },
+        "saturation_time_s": {
+          "mean": 204.16875,
+          "std": 41.44880606799141,
+          "half_width": 2.5690236160014317,
+          "ci_low": 201.59972638399856,
+          "ci_high": 206.73777361600142
+        },
+        "excess_requests": {
+          "mean": 1377.4589388647644,
+          "std": 639.3756598188487,
+          "half_width": 39.62891396381103,
+          "ci_low": 1337.8300249009533,
+          "ci_high": 1417.0878528285755
+        }
+      },
+      {
+        "c": 3,
+        "threshold_req_s": 24.0,
+        "saturation_prob": {
+          "p_hat": 0.961,
+          "ci_low": 0.9471303986994359,
+          "ci_high": 0.971341200803912,
+          "half_width": 0.012105401052237971,
+          "meets_5pct_upper": false
+        },
+        "saturation_time_s": {
+          "mean": 70.73309999999998,
+          "std": 47.079744654646824,
+          "half_width": 2.9180328054492977,
+          "ci_low": 67.81506719455068,
+          "ci_high": 73.65113280544928
+        },
+        "excess_requests": {
+          "mean": 314.1914099150288,
+          "std": 344.0697779302175,
+          "half_width": 21.325665776841312,
+          "ci_low": 292.8657441381875,
+          "ci_high": 335.51707569187016
+        }
+      },
+      {
+        "c": 4,
+        "threshold_req_s": 32.0,
+        "saturation_prob": {
+          "p_hat": 0.504,
+          "ci_low": 0.473054712603807,
+          "ci_high": 0.534914672207502,
+          "half_width": 0.030929979801847484,
+          "meets_5pct_upper": false
+        },
+        "saturation_time_s": {
+          "mean": 11.334599999999998,
+          "std": 20.979730979017628,
+          "half_width": 1.3003371979892826,
+          "ci_low": 10.034262802010716,
+          "ci_high": 12.63493719798928
+        },
+        "excess_requests": {
+          "mean": 37.60117872110954,
+          "std": 97.42634742282961,
+          "half_width": 6.0385475745535375,
+          "ci_low": 31.562631146556004,
+          "ci_high": 43.63972629566308
+        }
+      },
+      {
+        "c": 5,
+        "threshold_req_s": 40.0,
+        "saturation_prob": {
+          "p_hat": 0.1,
+          "ci_low": 0.08290915646323203,
+          "ci_high": 0.12015236240588041,
+          "half_width": 0.01862160297132419,
+          "meets_5pct_upper": false
+        },
+        "saturation_time_s": {
+          "mean": 0.8500999999999999,
+          "std": 4.263517042016786,
+          "half_width": 0.2642555240360503,
+          "ci_low": 0.5858444759639496,
+          "ci_high": 1.11435552403605
+        },
+        "excess_requests": {
+          "mean": 2.60055047957798,
+          "std": 19.83842397248144,
+          "half_width": 1.229598256846087,
+          "ci_low": 1.370952222731893,
+          "ci_high": 3.830148736424067
+        }
+      },
+      {
+        "c": 6,
+        "threshold_req_s": 48.0,
+        "saturation_prob": {
+          "p_hat": 0.012,
+          "ci_low": 0.006877579092159561,
+          "ci_high": 0.020857473928157594,
+          "half_width": 0.0069899474179990154,
+          "meets_5pct_upper": true
+        },
+        "saturation_time_s": {
+          "mean": 0.0691,
+          "std": 0.977369142361493,
+          "half_width": 0.06057796705070248,
+          "ci_low": 0.008522032949297514,
+          "ci_high": 0.12967796705070248
+        },
+        "excess_requests": {
+          "mean": 0.19575203099051378,
+          "std": 3.4107596363986055,
+          "half_width": 0.21140107244679177,
+          "ci_low": -0.01564904145627799,
+          "ci_high": 0.40715310343730554
+        }
+      },
+      {
+        "c": 7,
+        "threshold_req_s": 56.0,
+        "saturation_prob": {
+          "p_hat": 0.002,
+          "ci_low": 0.000548632102457155,
+          "ci_high": 0.007262958889587807,
+          "half_width": 0.003357163393565326,
+          "meets_5pct_upper": true
+        },
+        "saturation_time_s": {
+          "mean": 0.0008,
+          "std": 0.01999399309192038,
+          "half_width": 0.001239240530765958,
+          "ci_low": -0.000439240530765958,
+          "ci_high": 0.002039240530765958
+        },
+        "excess_requests": {
+          "mean": 0.0002621377407855356,
+          "std": 0.007763980513565609,
+          "half_width": 0.00048121649778781045,
+          "ci_low": -0.00021907875700227488,
+          "ci_high": 0.0007433542385733461
+        }
+      }
+    ]
+  }
+}
