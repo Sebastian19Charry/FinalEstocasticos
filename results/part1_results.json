@@ -1,0 +1,30 @@
+{
+  "n_paths": 1000,
+  "dt_s": 0.1,
+  "theta_s_inv": 0.016666666666666666,
+  "sigma": 0.04,
+  "theoretical_variance": 0.048,
+  "expected_rel_error": 0.044721359549995794,
+  "expected_rel_error_pct": 4.47213595499958,
+  "checks": {
+    "t=300s": {
+      "time_s": 300.0,
+      "sample_mean": -0.007901767327398829,
+      "sample_variance": 0.05104825057136446,
+      "abs_error": 0.003048250571364458,
+      "rel_error": 0.06350522023675954,
+      "rel_error_pct": 6.350522023675954,
+      "ratio_to_expected": 1.4200198937548962
+    },
+    "t=600s": {
+      "time_s": 600.0,
+      "sample_mean": -0.0031013068951351555,
+      "sample_variance": 0.04591755579648061,
+      "abs_error": 0.0020824442035193916,
+      "rel_error": 0.043384254239987326,
+      "rel_error_pct": 4.338425423998733,
+      "ratio_to_expected": 0.9701014163374514
+    }
+  },
+  "plot_5_max_rate_req_s": 45.90233967029297
+}
